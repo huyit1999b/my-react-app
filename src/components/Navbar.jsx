@@ -1,0 +1,13 @@
+// filepath: src/components/Navbar.jsx
+import React from 'react'
+import { Link } from 'react-router-dom'
+
+export default function Navbar() {
+  return (
+    <nav className="p-4 bg-gray-100 flex gap-4">
+      <Link to="/home" className="text-blue-600 hover:underline">Home</Link>
+      <Link to="/about" className="text-blue-600 hover:underline">About</Link>
+      <Link to="/contact" className="text-blue-600 hover:underline">Contact</Link>
+    </nav>
+  )
+}
